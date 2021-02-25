@@ -10,8 +10,8 @@ I'm going to test run the Kendo idea. Should it have a 3rd person view with a ce
 
 Day's results:
 
-- I have a basic controller and scene environment setup.
+- I have a basic controller and scene environment setup. The controller will be very discrete and translational, not continuous. It may slerp for certain inflection movements. Also added special key-press movements like the Thunder step move in Kendo (need to press shift and arrow keys at the same time).
 - I iterated something for a very deliberate Kendo-based shunpo/movement system. it uses a UNIT action system that I made up.
 - Flowing, deliberate, discrete movement. As sensei would say, like a moving mountain, or someone looking far at the horizon. :: Add a mountain background.
 - Added a calming water pond and sakura petals for effect. Zen is the desired sensation.
-- Idea: Add moving words that are influenced by the player / enemy's very deliberate/intentional shunpo. Haikus or some kind of poetry? Movement-Poetry.
+- Idea: Add moving words that are influenced by the player / enemy's very deliberate/intentional shunpo. Haikus or some kind of poetry? Movement-Poetry. Merging poetry and combat together deeply.
