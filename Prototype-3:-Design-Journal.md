@@ -6,4 +6,4 @@ Started thinking about prototype 3. The strongest contenders are :
 - A more advanced builder game.
 
 I put up a simple menu, and imported game assets from prototype 2. 
-I'm going to test run the Kendo idea.
+I'm going to test run the Kendo idea. Should it have a 3rd person view with a centered camera aim lock, or a first-person view?
