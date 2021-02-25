@@ -15,5 +15,6 @@ Day's results:
 - Flowing, deliberate, discrete movement. As sensei would say, like a moving mountain, or someone looking far at the horizon. :: Add a mountain background.
 - Added a calming water pond and sakura petals for effect. Zen is the desired sensation.
 - Idea: Add moving words that are influenced by the player / enemy's very deliberate/intentional shunpo. Haikus or some kind of poetry? Movement-Poetry. Merging poetry and combat together deeply.
+- The explosiveness and intent of Kendo movements must be felt.
 
 Questions: Does the enemy mirror the player's movement? Can the player circle around the enemy and vice-versa? (Circle-discrete movement)
