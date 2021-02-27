@@ -5,6 +5,7 @@ Started thinking about prototype 3. The strongest contenders are :
 - A dramatic shopkeeper game. Gangsters invade your shop at night. Defend it then and cook during the day. Place traps to prepare for them?
 - A more advanced builder game.
 - A game where you walk around and peddle wares to people who do the real hero's job. I've always liked games where you just trade things and manage a business basically.
+ I.e., a peddling merchant throwing sacks of goods at passing adventurers, and refilling stocks along the way by trading  and buying goods to sell.
 
 I put up a simple menu, and imported game assets from prototype 2. 
 I'm going to test run the Kendo idea. Should it have a 3rd person view with a centered camera aim lock, or a first-person view?
