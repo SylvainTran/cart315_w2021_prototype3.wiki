@@ -1,4 +1,4 @@
-_2021-02-24_
+_24-02-2021_
 
 Started thinking about prototype 3. The strongest contenders are : 
 - A Kendo combat game with elements from other games that I liked. I always liked this sport and I was good at it in college. It combines speed and reflexes, but also explosiveness and cunning.
@@ -21,6 +21,6 @@ Day's results:
 
 Questions: Does the enemy mirror the player's movement? Can the player circle around the enemy and vice-versa? (Circle-discrete movement)
 
-_28-02_2021_
+_28-02-2021_
 
 I decided today to the peddling merchant idea instead.
