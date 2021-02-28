@@ -20,3 +20,7 @@ Day's results:
 - The explosiveness and intent of Kendo movements must be felt.
 
 Questions: Does the enemy mirror the player's movement? Can the player circle around the enemy and vice-versa? (Circle-discrete movement)
+
+_28-02_2021_
+
+I decided today to the peddling merchant idea instead.
