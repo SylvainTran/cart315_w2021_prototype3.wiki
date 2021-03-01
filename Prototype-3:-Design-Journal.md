@@ -23,4 +23,4 @@ Questions: Does the enemy mirror the player's movement? Can the player circle ar
 
 _28-02-2021_
 
-I decided today to the peddling merchant idea instead. I'm not sure I can pull the Kendo idea in the timeframe I have (without being very glitchy).
+I decided today to the peddling merchant idea instead. I'm not sure I can pull the Kendo idea in the timeframe I have (without being very glitchy). Hnmn...
