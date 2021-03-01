@@ -29,4 +29,4 @@ Day's results:
 
 - I played back Skyrim's whiterun marketplace area again to get immersed in the merchant idea. Got a few tips! Was actually worth and enjoyable.
 - I researched the medieval merchant's life a bit, was useful.
-- I laid down a big chunk of the UML for the game. If I can specify/lay out requirements clearly, then the implementation which is separate is going to be clear, so the the design will be clear. This is a bit of an experiment, but so far I think it's a good idea. I will then worry about implementing the functions in Unity, without worrying about the graphical view handling details.
+- I laid down a big chunk of the UML for the game. If I can specify/lay out requirements clearly, then the implementation which is separate is going to be clear, so the game design will be clear. Hopefully. This is a bit of an experiment, but so far I think it's a good idea. I will then worry about implementing the functions in Unity, without worrying about the graphical view handling details.
