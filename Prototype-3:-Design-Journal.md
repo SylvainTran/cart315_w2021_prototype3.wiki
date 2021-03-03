@@ -30,3 +30,7 @@ Day's results:
 - I played back Skyrim's whiterun marketplace area again to get immersed in the merchant idea. Got a few tips! Was actually worth and enjoyable.
 - I researched the medieval merchant's life a bit, was useful.
 - I laid down a big chunk of the UML for the game. If I can specify/lay out requirements clearly, then the implementation which is separate is going to be clear, so the game design will be clear. Hopefully. This is a bit of an experiment, but so far I think it's a good idea. I will then worry about implementing the functions in Unity, without worrying about the graphical view handling details.
+
+_02_03_2021_
+
+Continuing on with iterations. I don't know what the game is yet. I added a bezier curve editor with the goal of putting the player on it like a railcoaster, after noticing that a large building looked like a distant goal to reach. Maybe a roadtrip game?
