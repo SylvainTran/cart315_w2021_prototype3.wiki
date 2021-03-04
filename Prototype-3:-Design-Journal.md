@@ -34,3 +34,7 @@ Day's results:
 _02-03-2021_
 
 Continuing on with iterations. I don't know what the game is yet. I added a bezier curve editor with the goal of putting the player on it like a railcoaster, after noticing that a large building looked like a distant goal to reach. Maybe a roadtrip game?
+
+_03-03-2021_
+
+I settled on a railcoaster death trivia game. The player has flashbacks about ridiculous memories (e.g., how many twinkies they ate on a particular day). If they fail to recall the facts, they fall off their seat and die! Hmm... This idea is feasible.
