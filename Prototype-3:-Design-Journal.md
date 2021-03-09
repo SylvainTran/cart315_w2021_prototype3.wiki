@@ -38,3 +38,7 @@ Continuing on with iterations. I don't know what the game is yet. I added a bezi
 _03-03-2021_
 
 I settled on a railcoaster death trivia game. The player has flashbacks about ridiculous memories (e.g., how many twinkies they ate on a particular day). If they fail to recall the facts, they fall off their seat and die! Hmm... This idea is feasible.
+
+_08-03-2021_
+
+It's become an educational game narrative!
