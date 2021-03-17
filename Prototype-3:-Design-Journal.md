@@ -49,4 +49,4 @@ _16-03-2021_
 
 Fixed the seat unfair ejection!
 My design question revolves around the idea of the rollercoaster as a metaphor. Riding the rollercoaster is supposed to make the player feel or experience something related to what the theme of the game is.
-My question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"?
+My main design question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"?
