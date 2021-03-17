@@ -45,6 +45,8 @@ It's become an educational game narrative! Make your child answer these math que
 The railcoaster is an interesting narrative foil. The player's performance/decision could alter the path of the demonic railcoaster at runtime (e.g., going towards an unbuilt deadend vs. looping back to a safe place). The railcoaster becomes a clear and engaging metaphor of decision-making risks and vertigo. I'm experimenting with tiny railcoaster paths. Simply putting a camera on the FPS player and making that player object a path follower attached to the railcoaster does the trick. Bézier curves are a God send. On a side note, these curves and the trailrenderer component go quite well together: interesting to think about what kinds of effects one could have.
 What about a museum of tiny railcoasters? Small experiences -- Walk on a miniature railcoaster with its own specific quirks and tailored questions/themes. Or the original plan which is to have a gigantic railcoaster, to accentuate the danger.
 
-_08-03-2021_
+_16-03-2021_
 
 Fixed the seat unfair ejection!
+My design question revolves around the idea of the rollercoaster as a metaphor. Riding the rollercoaster is supposed to make the player feel or experience something related to what the theme of the game is.
+My question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"?
