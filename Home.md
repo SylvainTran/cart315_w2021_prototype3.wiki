@@ -2,7 +2,7 @@
 0. Which was your favourite rollercoaster? First or second?
 1. Do you feel vertigo on the rollercoaster?
 2. Do you want to throw up?
-3. What is your experience of being on the rollercoaster? Describe feelings or thoughts.
+3. What is your experience of being on the rollercoaster? Describe feelings or thoughts about the things that you NOTICED the most.
 4. What do you think of the voice over acting and its meaning?
 5. What did you think about the demo "twinkie" trivia question? Is it too unfair, too hard or too easy?
 6. What do you think of the sound effects of the seat ejection (when you fail at the trivia quiz)?
