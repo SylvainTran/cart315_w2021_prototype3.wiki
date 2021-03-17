@@ -1,3 +1,7 @@
+# Design questions
+
+My main design question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"? The second main design question: Is the experience on the rollercoaster enough for this metaphor? Should my attention be spent more on the rollercoaster's design or are scenes in-between necessary?
+
 _24-02-2021_
 
 Started thinking about prototype 3. The strongest contenders are : 
@@ -49,4 +53,4 @@ _16-03-2021_
 
 Fixed the seat unfair ejection!
 My design question revolves around the idea of the rollercoaster as a metaphor. Riding the rollercoaster is supposed to make the player feel or experience something related to what the theme of the game is.
-My main design question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"?
+My main design question is, what are those elements that will be conducive to making the player's ride on the rollercoasters feel like a "metaphor"? The second main design question: Is the experience on the rollercoaster enough for this metaphor? Should my attention be spent more on the rollercoaster's design or are scenes in-between necessary?
