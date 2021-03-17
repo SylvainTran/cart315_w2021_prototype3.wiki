@@ -6,7 +6,7 @@
 4. What do you think of the voice over acting and its meaning?
 5. What did you think about the demo "twinkie" trivia question? Is it too unfair, too hard or too easy?
 6. What do you think of the sound effects of the seat ejection (when you fail at the trivia quiz)?
-7. Do you see gameplay opportunities happening while on the roller coaster or do you think that the riding "metaphor" works?
+7. Did you think being on the rollercoaster was the main highlight or was in the scenes in-between?
 
 # Intentions
 
