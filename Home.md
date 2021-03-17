@@ -1,4 +1,5 @@
 # Playtest questions
+0. Which was your favourite rollercoaster? First or second?
 1. Do you feel vertigo on the rollercoaster?
 2. Do you want to throw up?
 3. What is your experience of being on the rollercoaster? Describe feelings or thoughts.
