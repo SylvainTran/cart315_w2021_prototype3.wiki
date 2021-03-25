@@ -24,7 +24,7 @@ I do think that the tone of the game was a bit too dark... A lot of people repor
 
 ![banksy shoe shine mcdonald](https://untappedcities.com/wp-content/uploads/2013/10/Banksy-Sad-Ronald-McDonald-Big-Shoes-Shoe-Shiner-NYC.png)
 
-# Was it dark or was it zanny?
+# Was it dark or was it zany?
 
 "Zanniness is the only aesthetic category in our contemporary repertoire explicitly about this politically ambiguous intersection between culture and occupational performance, acting and service, playing and labouring." Sianne Ngai
 
