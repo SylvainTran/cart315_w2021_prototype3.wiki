@@ -17,6 +17,8 @@ Overall, it seems it is very difficult to evoke concepts such as amnesia (and de
 
 I do think that the tone of the game was a bit too dark... A lot of people reported discomfort, eerie, odd, distressing comments. Oh my God! that's crazy. It does make you think about how responsible you are for your game's meaning and communication, and how you communicate it is everything. It's just also hard to find the middle ground between wanting to communicate a vision that is very intricate and weird, but relevant as well. It's not certain that people are "playing the game as you intended" in this sort of experience. Edit: I've been thinking of a comment that pointed out that the saddening voice over with the amusement park's sounds was what caused the creepiness. I think that it reflected something that we all went through: feeling dejected inside while people around can feel perfectly happy and amusing. That contrast from interior to exterior, me vs them, is exaggerated in the case of an amusement park theme's happy laughing sounds that embodies the unfortunate location where the old man rides his misfortune of being amnesic or robbed of his most precious memories. It's a bit like the joker laughing like a maniac while being depressed inside: that's creepy. 
 
+![banksy shoe shine mcdonald](https://untappedcities.com/wp-content/uploads/2013/10/Banksy-Sad-Ronald-McDonald-Big-Shoes-Shoe-Shiner-NYC.png)
+
 # Was it dark or was it zanny?
 
 "Zanniness is the only aesthetic category in our contemporary repertoire explicitly about this politically ambiguous intersection between culture and occupational performance, acting and service, playing and labouring." Sianne Ngai
