@@ -1,7 +1,12 @@
 # Comments / Notes on playtesters' feedback (issues)
 - Please see the issues themselves -- I replied to each feedback individually
 
-In general though the playtesters reported massive discomfort and unpleasant emotions in the game. That's great because it was half of my intention -- to put people outside of their comfort zone in this virtual area. Not sure if I overdid it and also if I'm putting people off from the concept either, though.
+Sebastien said that listening to an old man talk about his life on a rollercoaster is certainly an odd experience. The game had some promising concept behind in general but it was hard to understand the "fil conducteur" of the game. It seems expectations are different for playing games (most people expect stories to make sense, but I liked not making sense in a way here). He also like the ambience. Patrick reported that the sounds and ambience were eerie and intriguing. The seat ejection sound was real sad. Xavier said he felt sick and disoriented, and he reported wanting to throw up. Amanda reported feeling dizzy for five minutes after closing the game, and most of the affective responses were pretty distressing and saddening. Isabel reported the complete opposite, basically. People also reported liking different rollercoasters for very different reasons: the first one for realism, the second one for loop complexity, and the third one for some reason). All in all, the individual responses were so polarized that I think there's probably some underlying third variable that is uncontrolled by the experiment. It may be individual tolerance to motion and motion sickness?
+
+People who felt sick or wanted to throw up: 2
+People who felt tolerant: 3
+
+In general though the playtesters either reported massive discomfort and unpleasant emotions in the game, or some just reported indifference. The discomfort is great because it was half of my intention -- to put people outside of their comfort zone in this virtual area. (The discomfort in art or the aesthetics of discomfort). Not sure if I overdid it and also if I'm putting people off from the concept either, though.
 
 People reported that the in-between scenes were pretty much favoured than the rollercoaster though. It seems there should be something to do on it, and I thought about gameplay revolving on the rollercoaster. But the experience itself has a lot of design nitpicks to add to make it really feel the way it was intended, which right now I don't think it came across completely.
 
